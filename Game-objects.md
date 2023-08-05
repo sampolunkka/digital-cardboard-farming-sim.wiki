@@ -16,3 +16,5 @@ Movement of the card is controlled by its movementMode property. It dtermines ho
 * Instant
 * Fast
 * Slow
+
+A card will always move towards it’s anchor point and the movement of cards in the game space should be controlled by changing it’s anchor point.
